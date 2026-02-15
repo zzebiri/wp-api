@@ -1,0 +1,157 @@
+{
+  
+  "clients": [
+    {
+      "id": "c2b3c4d5-2222-4b6c-8d7e-2234567890bc",
+      "user": {
+        "id": "u2b3c4d5-2222-4c6d-8e7f-2234567890bc",
+        "firstName": "David",
+        "lastName": "Smith",
+        "email": "david.smith@example.com",
+        "phone": "234-567-8901",
+        "role": "client",
+        "avatar": "https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=facearea&w=1024&h=1024&q=80",
+        "createdAt": "2026-01-11T10:00:00Z"
+      },
+      "partnerName": "Eva Smith",
+      "weddingDate": "2026-08-20",
+      "venueName": "Sunset Gardens",
+      "venueAddress": "45 Sunset Blvd, Beach City",
+      "phone": "234-567-8901",
+      "totalBookings": 1,
+      "notes": "",
+      "createdAt": "2026-01-11T10:00:00Z",
+      "updatedAt": "2026-01-12T12:30:00Z"
+    },
+    {
+      "id": "c3c4d5e6-3333-4d7e-9f8g-3234567890cd",
+      "user": {
+        "id": "u3c4d5e6-3333-4e7f-9g8h-3234567890cd",
+        "firstName": "Frank",
+        "lastName": "Miller",
+        "email": "frank.miller@example.com",
+        "phone": "345-678-9012",
+        "role": "client",
+        "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=facearea&w=1024&h=1024&q=80",
+        "createdAt": "2026-01-12T11:30:00Z"
+      },
+      "partnerName": "Grace Miller",
+      "weddingDate": "2026-09-10",
+      "venueName": "Royal Banquet Hall",
+      "venueAddress": "78 King St, Uptown",
+      "phone": "345-678-9012",
+      "totalBookings": 0,
+      "notes": "Prefers indoor ceremony",
+      "createdAt": "2026-01-12T11:30:00Z",
+      "updatedAt": "2026-01-13T09:15:00Z"
+    },
+    {
+      "id": "c4d5e6f7-4444-4e8f-0a1b-4234567890de",
+      "user": {
+        "id": "u4d5e6f7-4444-4f9g-0b1c-4234567890de",
+        "firstName": "Hannah",
+        "lastName": "Lee",
+        "email": "hannah.lee@example.com",
+        "phone": "456-789-0123",
+        "role": "client",
+        "createdAt": "2026-01-13T08:45:00Z"
+      },
+      "partnerName": "Ian Lee",
+      "weddingDate": "2026-07-05",
+      "venueName": "Crystal Lake Resort",
+      "venueAddress": "99 Lakeview Rd, Countryside",
+      "phone": "456-789-0123",
+      "totalBookings": 3,
+      "notes": "Outdoor ceremony preferred",
+      "createdAt": "2026-01-13T08:45:00Z",
+      "updatedAt": "2026-01-14T10:00:00Z"
+    },
+    {
+      "id": "c5e6f7g8-5555-4f0a-1b2c-5234567890ef",
+      "user": {
+        "id": "u5e6f7g8-5555-4g1b-2c3d-5234567890ef",
+        "firstName": "Jack",
+        "lastName": "Davis",
+        "email": "jack.davis@example.com",
+        "phone": "567-890-1234",
+        "role": "client",
+        "createdAt": "2026-01-14T09:10:00Z"
+      },
+      "partnerName": "Kelly Davis",
+      "weddingDate": "2026-11-22",
+      "venueName": "Elegant Palace",
+      "venueAddress": "12 Royal Rd, Downtown",
+      "phone": "567-890-1234",
+      "totalBookings": 1,
+      "notes": "",
+      "createdAt": "2026-01-14T09:10:00Z",
+      "updatedAt": "2026-01-14T15:45:00Z"
+    },
+    {
+      "id": "c6f7g8h9-6666-4g2b-3c4d-6234567890f0",
+      "user": {
+        "id": "u6f7g8h9-6666-4h3c-4d5e-6234567890f0",
+        "firstName": "Laura",
+        "lastName": "Wilson",
+        "email": "laura.wilson@example.com",
+        "phone": "678-901-2345",
+        "role": "client",
+        "avatar": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=facearea&w=1024&h=1024&q=80",
+        "createdAt": "2026-01-15T07:30:00Z"
+      },
+      "partnerName": "Matt Wilson",
+      "weddingDate": "2026-10-18",
+      "venueName": "Garden Terrace",
+      "venueAddress": "77 Greenway Blvd, Suburbia",
+      "phone": "678-901-2345",
+      "totalBookings": 2,
+      "notes": "Allergic to shellfish",
+      "createdAt": "2026-01-15T07:30:00Z",
+      "updatedAt": "2026-01-16T10:00:00Z"
+    },
+    {
+      "id": "c7g8h9i0-7777-4h3c-5d6e-7234567890f1",
+      "user": {
+        "id": "u7g8h9i0-7777-4i4d-5e6f-7234567890f1",
+        "firstName": "Nathan",
+        "lastName": "Clark",
+        "email": "nathan.clark@example.com",
+        "phone": "789-012-3456",
+        "role": "client",
+        "avatar": null,
+        "createdAt": "2026-01-16T08:00:00Z"
+      },
+      "partnerName": "Olivia Clark",
+      "weddingDate": "2026-12-05",
+      "venueName": "Skyline Hall",
+      "venueAddress": "200 Cityview St, Metro City",
+      "phone": "789-012-3456",
+      "totalBookings": 0,
+      "notes": "No special requests",
+      "createdAt": "2026-01-16T08:00:00Z",
+      "updatedAt": "2026-01-16T08:00:00Z"
+    },
+    {
+      "id": "4b211bdc-7697-4f48-aa02-47409aa1cfde",
+      "user": {
+        "id": "53ffd6ea-9fed-4e68-a774-320f14251030",
+        "firstName": "test",
+        "lastName": "test",
+        "email": "",
+        "phone": "",
+        "role": "client",
+        "avatar": null,
+        "createdAt": "2026-02-15T15:58:08.448Z"
+      },
+      "partnerName": "test part",
+      "weddingDate": "2026-02-14T23:00:00.000Z",
+      "venueName": "test address",
+      "venueAddress": "test address",
+      "phone": "",
+      "totalBookings": 0,
+      "notes": "",
+      "createdAt": "2026-02-15T15:58:08.448Z",
+      "updatedAt": "2026-02-15T15:58:08.448Z"
+    }
+  ]
+}
